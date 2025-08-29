@@ -1,0 +1,147 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!-- Hero Section -->
+<section class="hero-section">
+    <div class="container">
+        <div class="fade-in-up">
+            <h1><i class="fas fa-graduation-cap me-3"></i>TrainingSystemMVC</h1>
+            <p class="lead">A modern, comprehensive training management system built with ASP.NET Core MVC</p>
+            <div class="mt-4">
+                <a href="@Url.Action("Index", "Course")" class="btn btn-light btn-lg me-3">
+                    <i class="fas fa-book me-2"></i>Browse Courses
+                </a>
+                <a href="@Url.Action("Register", "Account")" class="btn btn-outline-light btn-lg">
+                    <i class="fas fa-user-plus me-2"></i>Get Started
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="container">
+    <div class="text-center mb-5">
+        <h2 class="display-5 fw-bold">Why Choose TrainingSystemMVC?</h2>
+        <p class="lead text-muted">Built with modern technologies and best practices</p>
+    </div>
+    
+    <div class="features-grid">
+        <div class="feature-card fade-in-up">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Secure & Reliable</h3>
+            <p>Built with ASP.NET Core security features including authentication, authorization, and data protection.</p>
+        </div>
+        
+        <div class="feature-card fade-in-up">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Responsive Design</h3>
+            <p>Modern, mobile-first design that works perfectly on all devices and screen sizes.</p>
+        </div>
+        
+        <div class="feature-card fade-in-up">
+            <i class="fas fa-rocket"></i>
+            <h3>High Performance</h3>
+            <p>Optimized for speed with efficient database queries and modern web technologies.</p>
+        </div>
+        
+        <div class="feature-card fade-in-up">
+            <i class="fas fa-users"></i>
+            <h3>User Management</h3>
+            <p>Complete user registration, login, and profile management system.</p>
+        </div>
+        
+        <div class="feature-card fade-in-up">
+            <i class="fas fa-chart-line"></i>
+            <h3>Course Management</h3>
+            <p>Easily create, edit, and manage training courses with instructor assignments.</p>
+        </div>
+        
+        <div class="feature-card fade-in-up">
+            <i class="fas fa-code"></i>
+            <h3>Clean Architecture</h3>
+            <p>Built using MVC pattern with separation of concerns and maintainable code structure.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Technology Stack Section -->
+<section class="container mt-5">
+    <div class="card">
+        <div class="card-header">
+            <h3 class="mb-0"><i class="fas fa-tools me-2"></i>Technology Stack</h3>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="fas fa-server me-2"></i>Backend</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-check text-success me-2"></i>ASP.NET Core 8.0</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Entity Framework Core</li>
+                        <li><i class="fas fa-check text-success me-2"></i>MVC Architecture</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Dependency Injection</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h5><i class="fas fa-palette me-2"></i>Frontend</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-check text-success me-2"></i>Bootstrap 5</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Font Awesome Icons</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Modern CSS3</li>
+                        <li><i class="fas fa-check text-success me-2"></i>Responsive Design</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Call to Action -->
+<section class="container mt-5 text-center">
+    <div class="card bg-gradient-primary text-white">
+        <div class="card-body py-5">
+            <h3 class="mb-3">Ready to Get Started?</h3>
+            <p class="mb-4">Join our training platform and start managing your courses today.</p>
+            <a href="@Url.Action("Register", "Account")" class="btn btn-light btn-lg me-3">
+                <i class="fas fa-user-plus me-2"></i>Create Account
+            </a>
+            <a href="@Url.Action("Login", "Account")" class="btn btn-outline-light btn-lg">
+                <i class="fas fa-sign-in-alt me-2"></i>Sign In
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Developer Info Section -->
+<section class="container mt-5">
+    <div class="card">
+        <div class="card-body text-center">
+            <h4><i class="fas fa-code me-2"></i>Developer Information</h4>
+            <p class="text-muted mb-3">This application was developed as a demonstration of modern web development skills.</p>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <i class="fas fa-user-tie fa-2x text-primary mb-2"></i>
+                        <h6>Developer</h6>
+                        <p class="text-muted">[Your Name]</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <i class="fas fa-calendar fa-2x text-primary mb-2"></i>
+                        <h6>Project Date</h6>
+                        <p class="text-muted">January 2025</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center">
+                        <i class="fas fa-tag fa-2x text-primary mb-2"></i>
+                        <h6>Version</h6>
+                        <p class="text-muted">1.0.0</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
